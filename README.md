@@ -166,7 +166,7 @@ This project is for educational and portfolio purposes.
 
 ## 👤 Author
 
-Built as a demonstration of automation, API integration, and video processing capabilities.
+Built for personall client work requiring automation, API integration, and video processing capabilities.
 
 ---
 
