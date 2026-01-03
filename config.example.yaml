@@ -1,0 +1,33 @@
+- Configuration:
+    Apply_Config: false
+    Authentication: {}
+    Files:
+      db_file: download_history.sqlite
+      input_file: URLs.txt
+      output_folder: Downloads
+      output_last_forum_post_file: URLs_last_post.txt
+    JDownloader:
+      jdownloader_device: null
+      jdownloader_enable: false
+      jdownloader_password: null
+      jdownloader_username: null
+    Runtime:
+      attempts: 10
+      connection_timeout: 15
+      disable_attempt_limit: false
+      exclude_audio: true
+      exclude_images: true
+      exclude_other: false
+      exclude_videos: false
+      ignore_history: false
+      include_id: false
+      mark_downloaded: false
+      output_last_forum_post: false
+      proxy: null
+      ratelimit: 50
+      required_free_space: 5
+      separate_posts: false
+      skip_hosts: []
+      threads: 0
+      throttle: 0.5
+

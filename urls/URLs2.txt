@@ -1,0 +1,2 @@
+# Example URLs file
+# Add media URLs here, one per line

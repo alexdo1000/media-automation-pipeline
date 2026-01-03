@@ -1,0 +1,27 @@
+videoPreview:
+  beginningTime: 3
+  duration: 7
+redGif:
+  token: YOUR_REDGIFS_TOKEN_HERE
+  tags: 
+    - tag1
+    - tag2
+    - tag3
+  uploadInterval: 5
+reddit:
+  pickleFile: 
+  users:
+    - username: YOUR_REDDIT_USERNAME
+      password: YOUR_REDDIT_PASSWORD
+      clientId: YOUR_REDDIT_CLIENT_ID
+      clientSecret: YOUR_REDDIT_CLIENT_SECRET
+      userAgent: windows:autopost.script:v1 (by u/YOUR_USERNAME)
+  sub: your_subreddit_here
+  crosspostSubreddits:
+    - subreddit1
+    - subreddit2
+  postInterval: 3431
+  crossPostInterval: 1014
+  replyInterval: 62
+outputYmlName: output
+
